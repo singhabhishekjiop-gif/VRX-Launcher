@@ -1,3 +1,4 @@
+
 name: Android CI
 
 on:
@@ -62,7 +63,7 @@ jobs:
           path: ZalithLauncher/build/outputs/apk/release/*
 
   BuildDebug:
-    if: startsWith(github.ref, 'refs/pull/') || github.ref_name != 'main'
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/pull/') || github.ref_name != 'main'
     runs-on: ubuntu-22.04
     strategy:
       matrix:
@@ -93,5 +94,6 @@ jobs:
       - name: Upload Debug ${{matrix.arch}}
         uses: actions/upload-artifact@v4
         with:
-          name: ZalithLauncher(Debug) ${{ matrix.arch }}
+          name: ZalithLauncher(Debug) ${{matrix.arch}}
           path: ZalithLauncher/build/outputs/apk/debug/*
+          
