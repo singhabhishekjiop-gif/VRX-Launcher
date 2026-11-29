@@ -1,5 +1,4 @@
 
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- VRX Launcher Gold Edition -->
 
@@ -36,10 +35,8 @@
     <color name="text_background_fill">#33222222</color>
 
     <color name="settings_category">#D4AF37</color>
-
     <color name="favorite_color">#FFD700</color>
-
     <color name="icon_color">#D4AF37</color>
-
     <color name="primary_text">#FFFFFF</color>
+
 </resources>
