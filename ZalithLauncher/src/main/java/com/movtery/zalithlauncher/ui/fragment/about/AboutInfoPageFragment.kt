@@ -75,7 +75,7 @@ class AboutInfoPageFragment() : Fragment(R.layout.fragment_about_info_page) {
                 qqGroupButton.visibility = View.GONE
             }
 
-            discordButton.setOnClickListener { ZHTools.openLink(requireActivity(), "https://discord.gg/yDDkTHp4cJ") }
+            discordButton.setOnClickListener { ZHTools.openLink(requireActivity(), "https://discord.gg/zFnTvZEu8e") }
         }
     }
 
